@@ -6,7 +6,11 @@
     "potentialValue": 150000,
     "engagementScore": 85,
     "potentialGrowth": 0.25,
-    "recommendedProducts": ["Investment Portfolio", "Private Banking"]
+    "recommendedProducts": ["Investment Portfolio", "Private Banking"],
+    "conversationStarters": [
+      "Hi John, I saw you recently showed interest in our private banking services. I'd love to chat about how we can help you achieve your financial goals.",
+      "I noticed you've been actively managing your investments. Have you considered looking into a more diversified portfolio? I have a few ideas that might interest you."
+    ]
   },
   {
     "id": 2,
@@ -15,7 +19,11 @@
     "potentialValue": 250000,
     "engagementScore": 92,
     "potentialGrowth": 0.5,
-    "recommendedProducts": ["Wealth Management", "Trust Services"]
+    "recommendedProducts": ["Wealth Management", "Trust Services"],
+    "conversationStarters": [
+      "Hi Jane, I hope you're doing well. I was reviewing your account and I think you'd be a great candidate for our wealth management program. Are you free for a quick chat this week?",
+      "I saw that you were looking into trust services. I can walk you through the benefits and how it can help you secure your family's future."
+    ]
   },
   {
     "id": 3,
@@ -24,7 +32,11 @@
     "potentialValue": 50000,
     "engagementScore": 60,
     "potentialGrowth": 0.1,
-    "recommendedProducts": ["Savings Account", "Credit Card"]
+    "recommendedProducts": ["Savings Account", "Credit Card"],
+    "conversationStarters": [
+      "Hi Peter, I hope you're having a great week. I wanted to let you know about our new high-yield savings account that I think you'll find very attractive.",
+      "I noticed you've been a loyal customer for a while now. I'd like to offer you a pre-approved credit card with some great perks. Are you interested?"
+    ]
   },
   {
     "id": 4,
@@ -33,7 +45,11 @@
     "potentialValue": 500000,
     "engagementScore": 98,
     "potentialGrowth": 0.8,
-    "recommendedProducts": ["Private Equity", "Alternative Investments"]
+    "recommendedProducts": ["Private Equity", "Alternative Investments"],
+    "conversationStarters": [
+      "Hi Mary, I saw you have a strong interest in investment opportunities. Have you ever considered private equity? I have an exclusive opportunity that I think you'll be very interested in.",
+      "I noticed you've been looking for ways to diversify your portfolio. I have some information about alternative investments that I'd be happy to share with you."
+    ]
   },
   {
     "id": 5,
@@ -42,6 +58,10 @@
     "potentialValue": 75000,
     "engagementScore": 75,
     "potentialGrowth": 0.15,
-    "recommendedProducts": ["Retirement Planning", "Insurance"]
+    "recommendedProducts": ["Retirement Planning", "Insurance"],
+    "conversationStarters": [
+      "Hi David, I hope you're doing well. I wanted to touch base and see if you've given any more thought to your retirement plan. I have some ideas that could help you reach your goals faster.",
+      "I saw you were looking at our insurance products. I can help you find the right coverage for your needs and budget."
+    ]
   }
 ]

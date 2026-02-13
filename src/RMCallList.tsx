@@ -9,6 +9,7 @@ interface Client {
   engagementScore: number;
   potentialGrowth: number;
   recommendedProducts: string[];
+  conversationStarters: string[];
 }
 
 const RMCallList: React.FC = () => {
@@ -58,6 +59,14 @@ const RMCallList: React.FC = () => {
               <ul style={{ margin: 0, padding: 0, listStyleType: 'none' }}>
                 {client.recommendedProducts.map(product => (
                   <li key={product} style={{ color: '#555' }}>{product}</li>
+                ))}
+              </ul>
+            </div>
+            <div style={{ gridColumn: '1 / -1', marginTop: '10px' }}>
+              <h4 style={{ margin: '0 0 5px', color: '#333' }}>Next Best Conversation</h4>
+              <ul style={{ margin: 0, padding: '0 0 0 20px', listStyleType: 'disc' }}>
+                {client.conversationStarters.map(starter => (
+                  <li key={starter} style={{ color: '#555', marginBottom: '5px' }}>{starter}</li>
                 ))}
               </ul>
             </div>
