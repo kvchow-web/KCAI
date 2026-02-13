@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "lastContact": "2024-07-20",
+    "potentialValue": 150000,
+    "engagementScore": 85,
+    "potentialGrowth": 0.25,
+    "recommendedProducts": ["Investment Portfolio", "Private Banking"]
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "lastContact": "2024-07-22",
+    "potentialValue": 250000,
+    "engagementScore": 92,
+    "potentialGrowth": 0.5,
+    "recommendedProducts": ["Wealth Management", "Trust Services"]
+  },
+  {
+    "id": 3,
+    "name": "Peter Jones",
+    "lastContact": "2024-07-15",
+    "potentialValue": 50000,
+    "engagementScore": 60,
+    "potentialGrowth": 0.1,
+    "recommendedProducts": ["Savings Account", "Credit Card"]
+  },
+  {
+    "id": 4,
+    "name": "Mary Johnson",
+    "lastContact": "2024-07-25",
+    "potentialValue": 500000,
+    "engagementScore": 98,
+    "potentialGrowth": 0.8,
+    "recommendedProducts": ["Private Equity", "Alternative Investments"]
+  },
+  {
+    "id": 5,
+    "name": "David Williams",
+    "lastContact": "2024-07-10",
+    "potentialValue": 75000,
+    "engagementScore": 75,
+    "potentialGrowth": 0.15,
+    "recommendedProducts": ["Retirement Planning", "Insurance"]
+  }
+]
